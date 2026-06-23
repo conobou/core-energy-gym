@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your private chauffeur-driven luxury vehicle online. Secure online reservation form for corporate, weddings, airport transfers, and Tricity tours.">
+    <meta name="keywords" content="book limousine online, ride reservation form, luxury taxi booking, hire chauffeur chandigarh">
+    <meta name="author" content="CHD Limo Rental">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.chdlimorental.com/booking.html">
+    <meta property="og:title" content="Book a Private Luxury Chauffeur Online | CHD Limo">
+    <meta property="og:description" content="Secure online reservation form. Book Mercedes, Cadillac, or Chevrolet SUVs in Chandigarh.">
+    <meta property="og:image" content="assets/img/hero_bg.png">
+
+    <title>Book a Private Luxury Chauffeur Online | CHD Limo Rental</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" id="header-logo">
+                <span class="logo-accent">CHD</span> LIMO RENTAL
+            </a>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="fleet.html" class="nav-link">Fleet</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="service-areas.html" class="nav-link">Service Areas</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQs</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <a href="booking.html" class="btn btn-gold btn-nav active" id="nav-booking-cta">Book Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sub Hero Banner -->
+        <section class="sub-hero" style="background-image: url('assets/img/hero_bg.png');">
+            <div class="sub-hero-content">
+                <h1 class="sub-hero-title">Book A Ride</h1>
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a><span>&gt;</span>Booking
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking-section">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <!-- Left side info -->
+                    <div class="booking-intro">
+                        <span class="subtitle">Online Reservation</span>
+                        <h2>Secure Your Private Chauffeur</h2>
+                        <p>Fill in details to reserve your premium ride. Our team will verify vehicle availability, calculate routing parameters, and send a reservation invoice quickly.</p>
+                        
+                        <div class="contact-quick">
+                            <div class="quick-item">
+                                <span class="quick-icon">📞</span>
+                                <div>
+                                    <span>Call to Book Directly</span>
+                                    <strong><a href="tel:+919876543210">+91 98765 43210</a></strong>
+                                </div>
+                            </div>
+                            <div class="quick-item">
+                                <span class="quick-icon">✉️</span>
+                                <div>
+                                    <span>24/7 Dispatch Desk</span>
+                                    <strong><a href="mailto:info@chdlimorental.com">info@chdlimorental.com</a></strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right side form -->
+                    <div class="booking-form-box">
+                        <form id="limo-booking-form" class="booking-form" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="booking-name">Full Name *</label>
+                                    <input type="text" id="booking-name" name="name" placeholder="John Doe" required>
+                                    <span class="error-msg" id="error-name">Please enter your full name.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-phone">Phone Number *</label>
+                                    <input type="tel" id="booking-phone" name="phone" placeholder="+91 98765 43210" required>
+                                    <span class="error-msg" id="error-phone">Please enter a valid phone number.</span>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label for="booking-email">Email Address *</label>
+                                    <input type="email" id="booking-email" name="email" placeholder="john@example.com" required>
+                                    <span class="error-msg" id="error-email">Please enter a valid email address.</span>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label for="booking-pickup">Pickup Location *</label>
+                                    <input type="text" id="booking-pickup" name="pickup" placeholder="E.g., IXC Airport, Sector 17, Hotel Hyatt" required>
+                                    <span class="error-msg" id="error-pickup">Please enter a pickup location.</span>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label for="booking-dropoff">Dropoff Location *</label>
+                                    <input type="text" id="booking-dropoff" name="dropoff" placeholder="Destination Address" required>
+                                    <span class="error-msg" id="error-dropoff">Please enter a dropoff destination.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-date">Pickup Date *</label>
+                                    <input type="date" id="booking-date" name="date" required>
+                                    <span class="error-msg" id="error-date">Please select a valid future date.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-time">Pickup Time *</label>
+                                    <input type="time" id="booking-time" name="time" required>
+                                    <span class="error-msg" id="error-time">Please select a pickup time.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-vehicle">Select Vehicle *</label>
+                                    <select id="booking-vehicle" name="vehicle" required>
+                                        <option value="" disabled selected>Choose a vehicle</option>
+                                        <option value="Mercedes S-Class">Mercedes S-Class (VIP Sedan)</option>
+                                        <option value="BMW 7 Series">BMW 7 Series (VIP Sedan)</option>
+                                        <option value="Cadillac Escalade SUV">Cadillac Escalade SUV (Elite SUV)</option>
+                                        <option value="Chevrolet Suburban">Chevrolet Suburban (Executive SUV)</option>
+                                        <option value="Mercedes-Benz Sprinter Van">Mercedes-Benz Sprinter Van (Group Cabin)</option>
+                                    </select>
+                                    <span class="error-msg" id="error-vehicle">Please select a vehicle model.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-passengers">Passengers *</label>
+                                    <input type="number" id="booking-passengers" name="passengers" min="1" max="15" placeholder="1" required>
+                                    <span class="error-msg" id="error-passengers">Please select passengers count (1-15).</span>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label for="booking-message">Special Instructions / Requests</label>
+                                    <textarea id="booking-message" name="message" rows="3" placeholder="Flight details, extra stops, child seat requirements..."></textarea>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-gold btn-block" id="booking-submit-btn">
+                                <span>Request Ride Booking</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Modal -->
+    <div class="modal-backdrop" id="success-modal">
+        <div class="success-modal">
+            <div class="modal-icon">✔</div>
+            <h3>Request Received Successfully</h3>
+            <p id="success-modal-text">Thank you! Your luxury transportation request has been sent to our central reservation system. A representative will contact you via phone or email shortly to confirm pricing and chauffeur assignment.</p>
+            <button class="btn btn-gold" id="close-modal-btn">Close Window</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col col-brand">
+                <a href="index.html" class="footer-logo">
+                    <span class="logo-accent">CHD</span> LIMO RENTAL
+                </a>
+                <p class="brand-desc">Elite private chauffeur services offering seamless luxury transportation throughout Chandigarh, Mohali, Panchkula, and Zirakpur since 2018.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Facebook">FB</a>
+                    <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+                    <a href="#" class="social-icon" aria-label="Twitter">TW</a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">LN</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services.html">Airport Transfers</a></li>
+                    <li><a href="services.html">Wedding Transportation</a></li>
+                    <li><a href="services.html">Corporate Travel</a></li>
+                    <li><a href="services.html">VIP & Diplomatic Drives</a></li>
+                    <li><a href="services.html">Group Outings</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>The Fleet</h3>
+                <ul class="footer-links">
+                    <li><a href="fleet.html">Mercedes S-Class</a></li>
+                    <li><a href="fleet.html">BMW 7 Series</a></li>
+                    <li><a href="fleet.html">Cadillac Escalade</a></li>
+                    <li><a href="fleet.html">Chevrolet Suburban</a></li>
+                    <li><a href="fleet.html">Mercedes Sprinter Van</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Service Areas</h3>
+                <ul class="footer-links">
+                    <li><a href="service-areas.html">Chandigarh Sectors</a></li>
+                    <li><a href="service-areas.html">Mohali & Kharar</a></li>
+                    <li><a href="service-areas.html">Panchkula & Pinjore</a></li>
+                    <li><a href="service-areas.html">Zirakpur & Derabassi</a></li>
+                    <li><a href="service-areas.html">Airport Road Region</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-container">
+                <p>&copy; 2026 CHD Limo Rental. All Rights Reserved. Sector 17, Chandigarh, India.</p>
+                <div class="bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
